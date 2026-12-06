@@ -6,7 +6,7 @@
   },
   "announcement": {
     "date_th": "06/12/2569",
-    "time": "09:10",
+    "time": "09:13",
     "round": 1
   },
   "price": {
@@ -16,10 +16,10 @@
     },
     "gold_ornament_96_5": {
       "tax_base": 59533.32,
-      "buy_per_gram": null,
+      "buy_per_gram": 3927,
       "sell": 61750
     }
   },
-  "generated_at": "2026-12-06T09:09:14+07:00",
-  "generated_timestamp": 1796522954153
+  "generated_at": "2026-12-06T09:24:37+07:00",
+  "generated_timestamp": 1796523877577
 }
