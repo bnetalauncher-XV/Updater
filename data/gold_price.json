@@ -5,7 +5,7 @@
     "url": "https://classic.goldtraders.or.th/DailyPrices.aspx"
   },
   "announcement": {
-    "date_th": "17/12/2569",
+    "date_th": "18/12/2569",
     "time": "16:26",
     "round": 16
   },
@@ -16,10 +16,10 @@
     },
     "gold_ornament_96_5": {
       "tax_base": 58017.32,
-      "buy_per_gram": 3827,
+      "buy_per_gram": null,
       "sell": 60200
     }
   },
-  "generated_at": "2026-12-17T23:59:38+07:00",
-  "generated_timestamp": 1797526778999
+  "generated_at": "2026-12-18T00:15:34+07:00",
+  "generated_timestamp": 1797527734178
 }
