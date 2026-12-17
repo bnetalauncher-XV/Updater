@@ -11,15 +11,15 @@
   },
   "price": {
     "gold_bar_96_5": {
-      "buy": 59200,
-      "sell": 59400
+      "buy": 59150,
+      "sell": 59350
     },
     "gold_ornament_96_5": {
-      "tax_base": 58017.32,
-      "buy_per_gram": 3827,
-      "sell": 60200
+      "tax_base": 57971.84,
+      "buy_per_gram": 3824,
+      "sell": 60150
     }
   },
-  "generated_at": "2026-12-17T15:20:07+07:00",
-  "generated_timestamp": 1797495607614
+  "generated_at": "2026-12-17T15:35:24+07:00",
+  "generated_timestamp": 1797496524571
 }
