@@ -6,20 +6,20 @@
   },
   "announcement": {
     "date_th": "21/12/2569",
-    "time": "12:23",
-    "round": 10
+    "time": "12:41",
+    "round": 12
   },
   "price": {
     "gold_bar_96_5": {
-      "buy": 59100,
-      "sell": 59300
+      "buy": 59000,
+      "sell": 59200
     },
     "gold_ornament_96_5": {
-      "tax_base": 57911.2,
-      "buy_per_gram": 3820,
-      "sell": 60100
+      "tax_base": 57820.24,
+      "buy_per_gram": 3814,
+      "sell": 60000
     }
   },
-  "generated_at": "2026-12-21T12:28:08+07:00",
-  "generated_timestamp": 1797830888690
+  "generated_at": "2026-12-21T12:43:56+07:00",
+  "generated_timestamp": 1797831836622
 }
