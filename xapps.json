@@ -13,7 +13,7 @@
     },
     {
       "id": "rvx_freeform",
-      "name": "RVX Freeform Safe V1",
+      "name": "RVX Fot Neta X",
       "icon": "▶",
       "color": "#DF3054",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/RVX_FreeformSafe_V1.apk",
@@ -23,7 +23,7 @@
     },
     {
       "id": "rvxm",
-      "name": "YouTube Music",
+      "name": "YouTube Music Fot Neta X",
       "description": "ฟังเพลงและมิวสิกวิดีโอ",
       "icon": "♫",
       "color": "#B23B50",
@@ -33,8 +33,8 @@
     },
     {
       "id": "googlemaps_freeform_v23",
-      "name": "Google Maps Freeform V23",
-      "description": "แผนที่และนำทาง เปิดแบบหน้าต่างลอย",
+      "name": "Google Maps CENTER",
+      "description": "แผนที่และนำทาง นำทางกลางจอแล้ว หากติดตั้งไม่ได้ ให้ลบตัวเก่า",
       "icon": "↗",
       "color": "#278A67",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/GoogleMaps_FreeformOnly_V23.apk",
@@ -44,13 +44,13 @@
     {
       "id": "disney_plus",
       "name": "Disney+",
-      "description": "รับชมภาพยนตร์และซีรีส์",
+      "description": "รับชมภาพยนตร์และซีรีส์ สุดมันส์จาก ดิสนีย์ ด้วยแอคเคาท์์ของคุณ",
       "icon": "D+",
       "color": "#3446A6",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/Disney%2B.xapk",
       "enabled": true,
       "type": "xapk",
-      "minSdk": 32
+      "minSdk": 30
     }
   ]
 }
