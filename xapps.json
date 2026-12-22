@@ -8,7 +8,8 @@
       "color": "#146BD1",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/MicroG2.apk",
       "enabled": true,
-      "description": "บริการเสริมสำหรับลงชื่อเข้าใช้บัญชี Google ในแอปที่รองรับ"
+      "description": "บริการเสริมสำหรับลงชื่อเข้าใช้บัญชี Google ในแอปที่รองรับ",
+      "type": "apk"
     },
     {
       "id": "rvx_freeform",
@@ -17,7 +18,39 @@
       "color": "#DF3054",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/RVX_FreeformSafe_V1.apk",
       "enabled": true,
-      "description": "ดูวิดีโอ YouTube และเปิดในหน้าต่างลอยได้"
+      "description": "ดูวิดีโอ YouTube และเปิดในหน้าต่างลอยได้",
+      "type": "apk"
+    },
+    {
+      "id": "rvxm",
+      "name": "YouTube Music",
+      "description": "ฟังเพลงและมิวสิกวิดีโอ",
+      "icon": "♫",
+      "color": "#B23B50",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/rvxm.apk",
+      "enabled": true,
+      "type": "apk"
+    },
+    {
+      "id": "googlemaps_freeform_v23",
+      "name": "Google Maps Freeform V23",
+      "description": "แผนที่และนำทาง เปิดแบบหน้าต่างลอย",
+      "icon": "↗",
+      "color": "#278A67",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/GoogleMaps_FreeformOnly_V23.apk",
+      "enabled": true,
+      "type": "apk"
+    },
+    {
+      "id": "disney_plus",
+      "name": "Disney+",
+      "description": "รับชมภาพยนตร์และซีรีส์",
+      "icon": "D+",
+      "color": "#3446A6",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/Disney%2B.xapk",
+      "enabled": true,
+      "type": "xapk",
+      "minSdk": 32
     }
   ]
 }
