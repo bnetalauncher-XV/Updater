@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "microg2",
+      "name": "MicroG 2",
+      "icon": "µG",
+      "color": "#146BD1",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/MicroG2.apk",
+      "enabled": true
+    },
+    {
+      "id": "rvx_freeform",
+      "name": "RVX Freeform Safe V1",
+      "icon": "▶",
+      "color": "#DF3054",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/RVX_FreeformSafe_V1.apk",
+      "enabled": true
+    }
+  ]
+}
