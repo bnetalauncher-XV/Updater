@@ -7,7 +7,8 @@
       "icon": "µG",
       "color": "#146BD1",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/MicroG2.apk",
-      "enabled": true
+      "enabled": true,
+      "description": "บริการเสริมสำหรับลงชื่อเข้าใช้บัญชี Google ในแอปที่รองรับ"
     },
     {
       "id": "rvx_freeform",
@@ -15,7 +16,8 @@
       "icon": "▶",
       "color": "#DF3054",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/RVX_FreeformSafe_V1.apk",
-      "enabled": true
+      "enabled": true,
+      "description": "ดูวิดีโอ YouTube และเปิดในหน้าต่างลอยได้"
     }
   ]
 }
