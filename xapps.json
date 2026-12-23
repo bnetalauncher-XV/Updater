@@ -1,3 +1,4 @@
+
 {
   "version": 1,
   "apps": [
@@ -35,7 +36,7 @@
       "id": "googlemaps_freeform_v23",
       "name": "Google Maps CENTER",
       "description": "แผนที่และนำทาง นำทางกลางจอแล้ว หากติดตั้งไม่ได้ ให้ลบตัวเก่า",
-      "icon": "↗",
+      "icon": "📍",
       "color": "#278A67",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/GoogleMaps_FreeformOnly_V23.apk",
       "enabled": true,
@@ -47,10 +48,30 @@
       "description": "รับชมภาพยนตร์และซีรีส์ สุดมันส์จาก ดิสนีย์ ด้วยแอคเคาท์์ของคุณ",
       "icon": "D+",
       "color": "#3446A6",
-      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/Disney%2B.xapk",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/Disney%2B.apkm",
       "enabled": true,
-      "type": "xapk",
+      "type": "apkm",
       "minSdk": 30
+    },
+    {
+      "id": "google_translate",
+      "name": "Google Translate",
+      "description": "แปลภาษาและสนทนากับชาวต่างชาติ ใช้งานร่วมกับ XLauncher Pro Max เพิ่มความสะดวก เหมาะสำหรับผู้ขับรถรับส่งผู้โดยสารชาวต่างชาติ",
+      "icon": "文A",
+      "color": "#4285F4",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/GTranslate.apk",
+      "enabled": true,
+      "type": "apk"
+    },
+    {
+      "id": "iqiyi",
+      "name": "iQIYI",
+      "description": "รับชมซีรีส์จีน เกาหลี ภาพยนตร์ อนิเมะ และรายการบันเทิงยอดนิยม เพลิดเพลินระหว่างจอดพักรถ",
+      "icon": "iQ",
+      "color": "#00A83C",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/iqiyi.apk",
+      "enabled": true,
+      "type": "apk"
     }
   ]
 }
