@@ -6,8 +6,8 @@
   },
   "announcement": {
     "date_th": "28/12/2569",
-    "time": "12:36",
-    "round": 13
+    "time": "12:44",
+    "round": 14
   },
   "price": {
     "gold_bar_96_5": {
@@ -20,6 +20,6 @@
       "sell": 59050
     }
   },
-  "generated_at": "2026-12-28T12:44:40+07:00",
-  "generated_timestamp": 1798436680330
+  "generated_at": "2026-12-28T12:59:47+07:00",
+  "generated_timestamp": 1798437587579
 }
