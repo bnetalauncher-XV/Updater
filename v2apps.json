@@ -13,7 +13,7 @@
     },
     {
       "id": "rvx_freeform",
-      "name": "RVX Fot Neta X",
+      "name": "RVX Fot Neta V2",
       "icon": "▶",
       "color": "#DF3054",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/V2rvx.apk",
@@ -32,9 +32,9 @@
       "type": "apk"
     },
     {
-      "id": "googlemaps_freeform_v23",
-      "name": "Google Maps CENTER",
-      "description": "แผนที่และนำทาง นำทางกลางจอแล้ว หากติดตั้งไม่ได้ ให้ลบตัวเก่า",
+      "id": "GoogleeMap",
+      "name": "Full Google Maps CENTER",
+      "description": "แผนที่และนำทาง นำทางกลางจอแล้ว และไม่ตัดตก หากติดตั้งไม่ได้ ให้ลบตัวเก่า",
       "icon": "📍",
       "color": "#278A67",
       "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/V2GoogleMap.apk",
