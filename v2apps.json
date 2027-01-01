@@ -16,9 +16,9 @@
       "name": "RVX Fot Neta X",
       "icon": "▶",
       "color": "#DF3054",
-      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/RVX_FreeformSafe_V1.apk",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/V2rvx.apk",
       "enabled": true,
-      "description": "ดูวิดีโอ YouTube และเปิดในหน้าต่างลอยได้",
+      "description": "ดูวิดีโอ YouTube แบบไม่ตัดตก ถ้าไม่เคยลง ลบของเก่าออกก่อน",
       "type": "apk"
     },
     {
@@ -37,7 +37,7 @@
       "description": "แผนที่และนำทาง นำทางกลางจอแล้ว หากติดตั้งไม่ได้ ให้ลบตัวเก่า",
       "icon": "📍",
       "color": "#278A67",
-      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/GoogleMaps_FreeformOnly_V23.apk",
+      "apkUrl": "https://github.com/bnetalauncher-XV/Updater/releases/download/v1.0/V2GoogleMap.apk",
       "enabled": true,
       "type": "apk"
     },
